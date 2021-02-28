@@ -10,10 +10,11 @@ localhost:3000/user/index - displays a list of all users in the database.
 
 localhost:3000/user/photo/id – return a web page displaying all of the photos belonging to that user.
 
-https://github.com/apurvasraj/PhotoSite/wiki/Section-1:
+*************************************link****************************
+URL to YouTube Video (that features going over how you created your EC2 configured instance): ****************************
 
-URL to YouTube Video (that features going over how you created your EC2 configured instance): https://www.youtube.com/watch?v=DcmaGCCc6V8
+URL showing launch of EC2 instance: **************************************
 
-URL showing launch of EC2 instance: https://github.com/apurvasraj/PhotoSite/wiki/Launching-an-EC2-instance
-
-Creating a Docker Image locally: https://github.com/apurvasraj/PhotoSite/files/5295326/Create.a.Docker.Image.locally.docx Youtube link for local docker creation : https://www.youtube.com/watch?v=WziUUjFGtwo&t=4s Dockerize Photosite Application: https://github.com/apurvasraj/PhotoSite/wiki/Dockerize-Photosite-Application:
+Creating a Docker Image locally: ***************************** 
+Youtube link for local docker creation : *********************** 
+Dockerize Photosite Application: *************************
