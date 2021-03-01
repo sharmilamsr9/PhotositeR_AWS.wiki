@@ -22,3 +22,13 @@ We will be creating three models namely User,Photo,Comment. Migration files are 
 - Creating a Docker Image locally and pushing into Docker Hub(Dockerize Photosite Application): [https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Creating-a-Docker-Image-locally-and-pushing-into-Docker-Hub(Dockerize-Photosite-Application)](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Creating-a-Docker-Image-locally-and-pushing-into-Docker-Hub(Dockerize-Photosite-Application))
 - Youtube link for locally implementing application in RubyMine and local docker creation : [https://youtu.be/bG1EfRwchwI](https://youtu.be/bG1EfRwchwI)
 
+# SECTION 2 Demonstration of Application working -successfully deployed via Docker & runs
+
+### SHOW A SEPERATE SCREEN SHOT FOR each new screen a user sees in using your application on the EC2 deployment featuring YOUR personal Docker Container in YOUR AWS account
+
+[https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Photosite-Application-screenshots-from-EC2](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Photosite-Application-screenshots-from-EC2)
+
+- URL featuring docker container and how create and Configure EC2 instance: [https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Launching-an-EC2-Instance](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Launching-an-EC2-Instance)
+
+### SHOW A SEPARATE SCREEN SHOT(s) showing the useage inside the Amazon AWS console
+
