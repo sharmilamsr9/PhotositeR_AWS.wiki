@@ -30,7 +30,13 @@ We will be creating three models namely User,Photo,Comment. Migration files are 
 
 - URL featuring docker container and how create and Configure EC2 instance: [https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Launching-an-EC2-Instance](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Launching-an-EC2-Instance)
 
-### SHOW A SEPARATE SCREEN SHOT(s) showing the useage inside the Amazon AWS console
+### SHOW A SEPARATE SCREEN SHOT(s) showing the usage inside the Amazon AWS console
+
+The below graphs show the CPU utilization of the EC2 instance, Disk Reads, Disk Read, Network packets etc.
+
+![](https://github.com/sharmilamsr9/PhotositeR_AWS/blob/master/Wiki_Images/CpuUsage_Images/CpuUsage1.png)
+![](https://github.com/sharmilamsr9/PhotositeR_AWS/blob/master/Wiki_Images/CpuUsage_Images/CpuUsage2.png)
+![](https://github.com/sharmilamsr9/PhotositeR_AWS/blob/master/Wiki_Images/CpuUsage_Images/CpuUsage3.png)
 
 # SECTION 3 :
 
