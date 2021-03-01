@@ -32,3 +32,13 @@ We will be creating three models namely User,Photo,Comment. Migration files are 
 
 ### SHOW A SEPARATE SCREEN SHOT(s) showing the useage inside the Amazon AWS console
 
+# SECTION 3 :
+
+Photosite application is working successfully both in local and on EC2 Instance!!!!:)
+
+# SECTION 4: YouTube URL
+
+Below is the youtube URL covering all the points.
+
+# SECTION 5: Special ISSUE 1 
+# SECTION 6: Special ISSUE 2
