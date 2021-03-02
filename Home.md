@@ -58,4 +58,10 @@ Below is the youtube URL covering all the points.
 
 [https://youtu.be/uMKc1wxsRXo](https://youtu.be/uMKc1wxsRXo)
 # SECTION 5: Special ISSUE 1 
+
+The below link is having the explanation on Issue1 along with screenshots.
+[https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Special-ISSUE-1](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Special-ISSUE-1)
 # SECTION 6: Special ISSUE 2
+
+The below link is having the explanation on Issue1 along with screenshots.
+[https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Special-ISSUE-2](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Special-ISSUE-2)
