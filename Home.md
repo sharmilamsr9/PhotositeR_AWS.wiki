@@ -56,5 +56,6 @@ Photosite application is working successfully both in local and on EC2 Instance!
 
 Below is the youtube URL covering all the points.
 
+[https://youtu.be/uMKc1wxsRXo](https://youtu.be/uMKc1wxsRXo)
 # SECTION 5: Special ISSUE 1 
 # SECTION 6: Special ISSUE 2
