@@ -24,6 +24,7 @@ We will be creating three models namely User,Photo,Comment. Migration files are 
 
 ### S3 bucket creation:
 Youtube link: [https://youtu.be/KBljVQpJMsc](https://youtu.be/KBljVQpJMsc)
+
 Screenshot link: [https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/S3-bucket-creation](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/S3-bucket-creation)
 
 # SECTION 2: Demonstration of Application working -successfully deployed via Docker & runs
@@ -44,6 +45,7 @@ The below graphs show the CPU utilization of the EC2 instance, Disk Reads, Disk 
 
 ### S3 bucket creation:
 Youtube link: [https://youtu.be/KBljVQpJMsc](https://youtu.be/KBljVQpJMsc)
+
 Screenshot link: [https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/S3-bucket-creation](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/S3-bucket-creation)
 
 # SECTION 3 :
