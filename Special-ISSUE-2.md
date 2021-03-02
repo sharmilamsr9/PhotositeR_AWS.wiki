@@ -14,6 +14,14 @@ An Elastic IP address doesn’t incur charges as long as all the following condi
 - The instance has only one Elastic IP address attached to it.
 - The Elastic IP address is associated with an attached network interface, such as a Network Load Balancer or NAT gateway.
 
-Step1:
-Step2:
-Step3:
+### Step1: Go to the Elastic Ip and click on "Associate Elastic IP address" button
+
+![](https://github.com/sharmilamsr9/PhotositeR_AWS/blob/master/Wiki_Images/Issue2Images/ElasticIp1.png)
+
+### Step2: The below page opens up . Here select the instance which you want to associate with and click on the "Associate" button.
+
+![](https://github.com/sharmilamsr9/PhotositeR_AWS/blob/master/Wiki_Images/Issue2Images/ElasticIp2.png)
+
+### Step3: Now the Elastic IP is associated successfully and below is the Summary page where we can see the Associated Instance and other details.
+
+![](https://github.com/sharmilamsr9/PhotositeR_AWS/blob/master/Wiki_Images/Issue2Images/ElasticIp3.png)
