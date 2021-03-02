@@ -63,5 +63,5 @@ The below link is having the explanation on Issue1 along with screenshots.
 [https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Special-ISSUE-1](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Special-ISSUE-1)
 # SECTION 6: Special ISSUE 2
 
-The below link is having the explanation on Issue1 along with screenshots.
+The below link is having the explanation on Issue2 along with screenshots.
 [https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Special-ISSUE-2](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/Special-ISSUE-2)
