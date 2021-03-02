@@ -42,6 +42,10 @@ The below graphs show the CPU utilization of the EC2 instance, Disk Reads, Disk 
 ![](https://github.com/sharmilamsr9/PhotositeR_AWS/blob/master/Wiki_Images/CpuUsage_Images/CpuUsage2.png)
 ![](https://github.com/sharmilamsr9/PhotositeR_AWS/blob/master/Wiki_Images/CpuUsage_Images/CpuUsage3.png)
 
+### S3 bucket creation:
+Youtube link: [https://youtu.be/KBljVQpJMsc](https://youtu.be/KBljVQpJMsc)
+Screenshot link: [https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/S3-bucket-creation](https://github.com/sharmilamsr9/PhotositeR_AWS/wiki/S3-bucket-creation)
+
 # SECTION 3 :
 
 Photosite application is working successfully both in local and on EC2 Instance!!!!:)
