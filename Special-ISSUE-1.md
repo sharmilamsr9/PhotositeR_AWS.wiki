@@ -35,5 +35,5 @@ OR
 Create a new S3 bucket in the same AWS Region of EC2 instance and create an IAM role with trust-policy.json. Replace disk-image-file-bucket with your S3 bucket name. Then Upload the image to the S3 bucket.
 Now run the AWS CLI command import-image. Finally the image will be imported as an AMI, then we should launch the instance from an AMI with choosing instance type and configuring it.
 
-# Cost->There is no cost to make an AMI itself, but if you're making it from a running instance you will pay the fees for running a micro instance which is about $0.02/hr, depending on availability region  
+## Cost->There is no cost to make an AMI itself, but if you're making it from a running instance you will have to pay the fees for running a micro instance which is about $0.02/hr, depending on availability region . 
 
